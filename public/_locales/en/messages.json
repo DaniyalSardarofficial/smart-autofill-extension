@@ -1,0 +1,242 @@
+{
+  "appName": {
+    "message": "Smart Application Autofill",
+    "description": "Extension name shown in Chrome toolbar and store."
+  },
+  "appDescription": {
+    "message": "Intelligent, modular, and local-only application form autofiller.",
+    "description": "Extension description shown in Chrome store and management page."
+  },
+  "setupTitle": {
+    "message": "Set Up Smart Autofill",
+    "description": "Title on the first-time password creation screen."
+  },
+  "setupDesc": {
+    "message": "Create a master password to encrypt your data locally.\nThis password never leaves your device.",
+    "description": "Description on the setup screen."
+  },
+  "masterPassword": {
+    "message": "Master Password",
+    "description": "Label for master password input."
+  },
+  "confirmPassword": {
+    "message": "Confirm Password",
+    "description": "Label for confirm password input."
+  },
+  "setMasterPassword": {
+    "message": "Set Master Password",
+    "description": "Button text for setting password."
+  },
+  "settingUp": {
+    "message": "Setting up…",
+    "description": "Loading text during setup."
+  },
+  "minChars": {
+    "message": "Minimum 4 characters",
+    "description": "Password field placeholder hint."
+  },
+  "reEnterPassword": {
+    "message": "Re-enter password",
+    "description": "Confirm password field placeholder."
+  },
+  "unlockTitle": {
+    "message": "Smart Autofill Locked",
+    "description": "Title on the popup unlock screen."
+  },
+  "unlockTitleDashboard": {
+    "message": "Dashboard Locked",
+    "description": "Title on the settings unlock screen."
+  },
+  "unlockDesc": {
+    "message": "Enter your master password to unlock.",
+    "description": "Description on the popup unlock screen."
+  },
+  "unlockDescDashboard": {
+    "message": "Enter your master password to access settings.",
+    "description": "Description on the settings unlock screen."
+  },
+  "unlock": {
+    "message": "Unlock",
+    "description": "Button text for unlocking the popup."
+  },
+  "unlockDashboard": {
+    "message": "Unlock Dashboard",
+    "description": "Button text for unlocking the settings."
+  },
+  "unlocking": {
+    "message": "Unlocking…",
+    "description": "Loading text during unlock."
+  },
+  "forgotPassword": {
+    "message": "Forgot password? Reset all data →",
+    "description": "Link text for resetting all data."
+  },
+  "smartAutofill": {
+    "message": "Smart Autofill",
+    "description": "Short app name displayed in the popup header."
+  },
+  "profile": {
+    "message": "Profile",
+    "description": "Label prefix before the profile name."
+  },
+  "fillCurrentPage": {
+    "message": "Fill Current Page",
+    "description": "Button text to fill the active page."
+  },
+  "processing": {
+    "message": "Processing...",
+    "description": "Button text while filling."
+  },
+  "previewMatches": {
+    "message": "Preview Matches",
+    "description": "Button text to preview matched fields."
+  },
+  "clearForm": {
+    "message": "Clear Form",
+    "description": "Button text to clear filled fields."
+  },
+  "settings": {
+    "message": "Settings",
+    "description": "Button text to open settings."
+  },
+  "localEncrypted": {
+    "message": "Local Encrypted Storage",
+    "description": "Footer text in popup."
+  },
+  "noCloudSync": {
+    "message": "No Cloud Sync",
+    "description": "Footer text in popup."
+  },
+  "encryptionInfo": {
+    "message": "AES-256-GCM + PBKDF2",
+    "description": "Encryption method label."
+  },
+  "localOnly": {
+    "message": "100% Local Encryption",
+    "description": "Security label on setup screen."
+  },
+  "approveFields": {
+    "message": "Approve fields before injecting",
+    "description": "Preview screen subtitle."
+  },
+  "selectAll": {
+    "message": "Select All",
+    "description": "Button text to select all matches."
+  },
+  "deselectAll": {
+    "message": "Deselect All",
+    "description": "Button text to deselect all matches."
+  },
+  "back": {
+    "message": "Back",
+    "description": "Button text to go back."
+  },
+  "confirmFill": {
+    "message": "Confirm & Fill",
+    "description": "Button text to confirm and fill selected fields."
+  },
+  "profileFieldEmpty": {
+    "message": "(profile field empty)",
+    "description": "Placeholder when a matched field has no profile value."
+  },
+  "matchedBy": {
+    "message": "Matched by",
+    "description": "Prefix before the matching feature name."
+  },
+  "personalInfo": {
+    "message": "Personal Information",
+    "description": "Settings tab name."
+  },
+  "addressDetails": {
+    "message": "Address Details",
+    "description": "Settings tab name."
+  },
+  "educationHistory": {
+    "message": "Education History",
+    "description": "Settings tab name."
+  },
+  "workExperience": {
+    "message": "Work Experience",
+    "description": "Settings tab name."
+  },
+  "skillsTech": {
+    "message": "Skills & Tech",
+    "description": "Settings tab name."
+  },
+  "customFields": {
+    "message": "Custom Fields",
+    "description": "Settings tab name."
+  },
+  "backupJson": {
+    "message": "Backup & JSON",
+    "description": "Settings tab name."
+  },
+  "saveChanges": {
+    "message": "Save Changes",
+    "description": "Button text in settings header."
+  },
+  "lockExtension": {
+    "message": "Lock",
+    "description": "Button text to lock the extension."
+  },
+  "unsavedChanges": {
+    "message": "Unsaved changes",
+    "description": "Warning text when there are unsaved changes."
+  },
+  "dashboardTitle": {
+    "message": "Smart Autofill Dashboard",
+    "description": "Settings page title."
+  },
+  "dashboardDesc": {
+    "message": "Configure your application data locally and securely.",
+    "description": "Settings page subtitle."
+  },
+  "profileSections": {
+    "message": "Profile Sections",
+    "description": "Sidebar heading in settings."
+  },
+  "changePassword": {
+    "message": "Change Password",
+    "description": "Button text in backup tab."
+  },
+  "currentPassword": {
+    "message": "Current Password",
+    "description": "Label for current password input."
+  },
+  "newPassword": {
+    "message": "New Password",
+    "description": "Label for new password input."
+  },
+  "confirmNew": {
+    "message": "Confirm New",
+    "description": "Label for confirm new password input."
+  },
+  "resetEverything": {
+    "message": "⚠ Reset Everything",
+    "description": "Button text for nuclear reset."
+  },
+  "mockSandbox": {
+    "message": "Running in mock browser development sandbox.",
+    "description": "Warning shown in dev mode."
+  },
+  "savedSuccess": {
+    "message": "Profile and field configurations saved successfully!",
+    "description": "Toast on successful save."
+  },
+  "noFieldsFound": {
+    "message": "No matchable form fields found on this page.",
+    "description": "Toast when no fields are detected."
+  },
+  "cmdFillDesc": {
+    "message": "Fill the current page with active profile",
+    "description": "Keyboard shortcut description for fill."
+  },
+  "cmdClearDesc": {
+    "message": "Clear autofilled fields on current page",
+    "description": "Keyboard shortcut description for clear."
+  },
+  "openSettings": {
+    "message": "Open Settings",
+    "description": "Tooltip for settings button."
+  }
+}

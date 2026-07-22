@@ -1,0 +1,182 @@
+{
+  "appName": {
+    "message": "سمارٹ ایپلیکیشن آٹوفل"
+  },
+  "appDescription": {
+    "message": "ذہین، ماڈیولر، اور مقامی طور پر محفوظ ایپلیکیشن فارم آٹوفلر۔"
+  },
+  "setupTitle": {
+    "message": "سمارٹ آٹوفل سیٹ اپ"
+  },
+  "setupDesc": {
+    "message": "اپنا ڈیٹا مقامی طور پر خفیہ کرنے کے لیے ماسٹر پاس ورڈ بنائیں۔\nیہ پاس ورڈ آپ کے آلے سے باہر نہیں جاتا۔"
+  },
+  "masterPassword": {
+    "message": "ماسٹر پاس ورڈ"
+  },
+  "confirmPassword": {
+    "message": "پاس ورڈ کی تصدیق"
+  },
+  "setMasterPassword": {
+    "message": "ماسٹر پاس ورڈ سیٹ کریں"
+  },
+  "settingUp": {
+    "message": "سیٹ اپ ہو رہا ہے…"
+  },
+  "minChars": {
+    "message": "کم از کم 4 حروف"
+  },
+  "reEnterPassword": {
+    "message": "پاس ورڈ دوبارہ درج کریں"
+  },
+  "unlockTitle": {
+    "message": "سمارٹ آٹوفل مقفل ہے"
+  },
+  "unlockTitleDashboard": {
+    "message": "ڈیش بورڈ مقفل ہے"
+  },
+  "unlockDesc": {
+    "message": "کھولنے کے لیے ماسٹر پاس ورڈ درج کریں۔"
+  },
+  "unlockDescDashboard": {
+    "message": "ترتیبات تک رسائی کے لیے ماسٹر پاس ورڈ درج کریں۔"
+  },
+  "unlock": {
+    "message": "کھولیں"
+  },
+  "unlockDashboard": {
+    "message": "ڈیش بورڈ کھولیں"
+  },
+  "unlocking": {
+    "message": "کھل رہا ہے…"
+  },
+  "forgotPassword": {
+    "message": "پاس ورڈ بھول گئے؟ تمام ڈیٹا ری سیٹ کریں ←"
+  },
+  "smartAutofill": {
+    "message": "سمارٹ آٹوفل"
+  },
+  "profile": {
+    "message": "پروفائل"
+  },
+  "fillCurrentPage": {
+    "message": "موجودہ صفحہ بھریں"
+  },
+  "processing": {
+    "message": "کارروائی جاری ہے..."
+  },
+  "previewMatches": {
+    "message": "مماثلتیں دیکھیں"
+  },
+  "clearForm": {
+    "message": "فارم صاف کریں"
+  },
+  "settings": {
+    "message": "ترتیبات"
+  },
+  "localEncrypted": {
+    "message": "مقامی خفیہ ذخیرہ"
+  },
+  "noCloudSync": {
+    "message": "کلاؤڈ ہم آہنگی نہیں"
+  },
+  "encryptionInfo": {
+    "message": "AES-256-GCM + PBKDF2"
+  },
+  "localOnly": {
+    "message": "100% مقامی خفیہ کاری"
+  },
+  "approveFields": {
+    "message": "انجیکشن سے پہلے فیلڈز کی منظوری دیں"
+  },
+  "selectAll": {
+    "message": "سب منتخب کریں"
+  },
+  "deselectAll": {
+    "message": "سب غیر منتخب کریں"
+  },
+  "back": {
+    "message": "واپس"
+  },
+  "confirmFill": {
+    "message": "تصدیق اور بھریں"
+  },
+  "profileFieldEmpty": {
+    "message": "(پروفائل فیلڈ خالی)"
+  },
+  "matchedBy": {
+    "message": "مماثلت بذریعہ"
+  },
+  "personalInfo": {
+    "message": "ذاتی معلومات"
+  },
+  "addressDetails": {
+    "message": "پتے کی تفصیلات"
+  },
+  "educationHistory": {
+    "message": "تعلیمی تاریخ"
+  },
+  "workExperience": {
+    "message": "کام کا تجربہ"
+  },
+  "skillsTech": {
+    "message": "مہارتیں اور ٹیکنالوجی"
+  },
+  "customFields": {
+    "message": "حسب ضرورت فیلڈز"
+  },
+  "backupJson": {
+    "message": "بیک اپ اور JSON"
+  },
+  "saveChanges": {
+    "message": "تبدیلیاں محفوظ کریں"
+  },
+  "lockExtension": {
+    "message": "مقفل کریں"
+  },
+  "unsavedChanges": {
+    "message": "غیر محفوظ تبدیلیاں"
+  },
+  "dashboardTitle": {
+    "message": "سمارٹ آٹوفل ڈیش بورڈ"
+  },
+  "dashboardDesc": {
+    "message": "اپنی درخواست کا ڈیٹا مقامی طور پر اور محفوظ طریقے سے ترتیب دیں۔"
+  },
+  "profileSections": {
+    "message": "پروفائل سیکشنز"
+  },
+  "changePassword": {
+    "message": "پاس ورڈ تبدیل کریں"
+  },
+  "currentPassword": {
+    "message": "موجودہ پاس ورڈ"
+  },
+  "newPassword": {
+    "message": "نیا پاس ورڈ"
+  },
+  "confirmNew": {
+    "message": "نئے کی تصدیق"
+  },
+  "resetEverything": {
+    "message": "⚠ سب کچھ ری سیٹ کریں"
+  },
+  "mockSandbox": {
+    "message": "Mock براؤزر ڈیولپمنٹ سینڈ باکس میں چل رہا ہے۔"
+  },
+  "savedSuccess": {
+    "message": "پروفائل اور فیلڈ کنفیگریشنز کامیابی سے محفوظ ہو گئیں!"
+  },
+  "noFieldsFound": {
+    "message": "اس صفحے پر کوئی مماثل فارم فیلڈز نہیں ملیں۔"
+  },
+  "cmdFillDesc": {
+    "message": "فعال پروفائل سے موجودہ صفحہ بھریں"
+  },
+  "cmdClearDesc": {
+    "message": "موجودہ صفحے پر آٹوفلڈ فیلڈز صاف کریں"
+  },
+  "openSettings": {
+    "message": "ترتیبات کھولیں"
+  }
+}
